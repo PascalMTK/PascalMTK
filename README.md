@@ -51,7 +51,18 @@
 <br />
 
 <h3>
-  <code>03</code>&nbsp; Activity
+  <code>03</code>&nbsp; Featured projects
+</h3>
+
+<a href="https://rentnamib.elixis.online">
+  <img src="assets/featured-rentnamib.svg" alt="RentNamib — verified rentals across Namibia. Aggregates rental listings and screens them for deposit-scam warning signs, with trust badges, daily updates and free email alerts. Live at rentnamib.elixis.online." width="100%" />
+</a>
+
+<br />
+<br />
+
+<h3>
+  <code>04</code>&nbsp; Activity
 </h3>
 
 <p align="center">

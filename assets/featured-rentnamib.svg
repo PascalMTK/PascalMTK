@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Featured project: RentNamib — verified rentals across Namibia. Aggregates rental listings and screens them for deposit-scam warning signs. Live at rentnamib.elixis.online.">
+  <style>
+    .sans { font-family: 'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+    .c { opacity: 0; animation: up .7s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    .trace { fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 220 2732; animation: trace 9s linear infinite; }
+    @keyframes trace { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -2952; } }
+    .float { animation: float 4s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    .bar { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1s cubic-bezier(.2,.7,.2,1) forwards; }
+    @keyframes grow { to { transform: scaleX(1); } }
+    .pulse { animation: pulse 1.8s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0E1328"/><stop offset="1" stop-color="#0B1020"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></linearGradient>
+    <radialGradient id="halo" cx=".95" cy="0" r=".7"><stop offset="0" stop-color="#34D399" stop-opacity=".14"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></radialGradient>
+  </defs>
+
+  <g class="c" style="animation-delay:.1s">
+    <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#bg)"/>
+    <rect x="1" y="1" width="1198" height="298" rx="16" fill="url(#halo)"/>
+    <rect x="1" y="1" width="1198" height="298" rx="16" fill="none" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect class="trace" x="1" y="1" width="1198" height="298" rx="16" stroke="#34D399"/>
+
+    <!-- header -->
+    <text class="mono" x="36" y="50" font-size="13" fill="#34D399" letter-spacing="2">★ FEATURED PROJECT / 2026</text>
+    <rect class="bar" x="36" y="64" width="160" height="2" fill="url(#acc)" style="animation-delay:.6s"/>
+    <g transform="translate(1000 30)">
+      <rect width="164" height="28" rx="14" fill="#34D399" fill-opacity=".12" stroke="#34D399" stroke-opacity=".5"/>
+      <circle class="pulse" cx="18" cy="14" r="4" fill="#34D399"/>
+      <text class="mono" x="32" y="19" font-size="12" fill="#34D399" letter-spacing="1.5">LIVE · IN PROD</text>
+    </g>
+
+    <!-- title -->
+    <text class="sans" x="36" y="112" font-size="34" font-weight="700" fill="#F8FAFC">RentNamib</text>
+    <text class="sans" x="232" y="112" font-size="18" fill="#94A3B8">— Verified rentals across Namibia</text>
+    <text class="sans" x="36" y="146" font-size="16" fill="#CBD5E1">Find your next home without the scams. Aggregates rental posts from across the web and</text>
+    <text class="sans" x="36" y="168" font-size="16" fill="#CBD5E1">screens every listing for deposit-scam warning signs before renters ever see it.</text>
+
+    <!-- highlights -->
+    <g class="mono" font-size="13">
+      <g transform="translate(36 200)">
+        <rect width="250" height="34" rx="8" fill="#FFFFFF" fill-opacity=".04" stroke="#FFFFFF" stroke-opacity=".08"/>
+        <text x="14" y="22" fill="#34D399">✓</text><text x="34" y="22" fill="#E2E8F0">Automated scam trust score</text>
+      </g>
+      <g transform="translate(298 200)">
+        <rect width="250" height="34" rx="8" fill="#FFFFFF" fill-opacity=".04" stroke="#FFFFFF" stroke-opacity=".08"/>
+        <text x="14" y="22" fill="#22D3EE">↻</text><text x="34" y="22" fill="#E2E8F0">Listings refreshed daily</text>
+      </g>
+      <g transform="translate(560 200)">
+        <rect width="250" height="34" rx="8" fill="#FFFFFF" fill-opacity=".04" stroke="#FFFFFF" stroke-opacity=".08"/>
+        <text x="14" y="22" fill="#C084FC">✉</text><text x="34" y="22" fill="#E2E8F0">Free custom email alerts</text>
+      </g>
+    </g>
+
+    <!-- badges legend -->
+    <g class="mono" font-size="12" transform="translate(36 268)">
+      <circle cx="5" cy="-4" r="5" fill="#34D399"/><text x="16" y="0" fill="#94A3B8">Verified</text>
+      <circle cx="105" cy="-4" r="5" fill="#FBBF24"/><text x="116" y="0" fill="#94A3B8">Caution</text>
+      <circle cx="200" cy="-4" r="5" fill="#F87171"/><text x="211" y="0" fill="#94A3B8">High risk</text>
+      <text x="320" y="0" fill="#475569">│  Windhoek · Swakopmund · Walvis Bay</text>
+    </g>
+
+    <!-- icon: house + shield -->
+    <g class="float" transform="translate(900 92)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M20 70 L100 10 L180 70" stroke="#22D3EE" stroke-width="2.4"/>
+      <path d="M38 58 V150 H162 V58" stroke="#22D3EE" stroke-width="2.4"/>
+      <rect x="84" y="104" width="32" height="46" stroke="#22D3EE" stroke-opacity=".6" stroke-width="2"/>
+      <g transform="translate(128 96)">
+        <path d="M30 0 L58 10 V32 C58 50 46 62 30 68 C14 62 2 50 2 32 V10 Z" fill="#0B1020" stroke="#34D399" stroke-width="2.4"/>
+        <path d="M18 34 L27 43 L43 24" stroke="#34D399" stroke-width="3"/>
+      </g>
+    </g>
+
+    <text class="mono" x="1164" y="276" font-size="13" fill="#22D3EE" text-anchor="end">rentnamib.elixis.online ↗</text>
+  </g>
+</svg>
